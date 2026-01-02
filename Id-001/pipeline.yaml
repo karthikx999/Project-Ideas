@@ -1,0 +1,43 @@
+
+---
+
+### 🔹 YAML Representation (Pipeline Definition)
+
+```yaml
+virtual_npu_pipeline:
+  input:
+    model:
+      formats:
+        - PyTorch
+        - ONNX
+        - TensorFlow
+
+  api_layer:
+    name: Virtual NPU API
+    responsibilities:
+      - Model ingestion
+      - Tensor abstraction
+      - Operator mapping
+
+  optimization_layer:
+    name: Graph Optimizer
+    techniques:
+      - Operator fusion
+      - Constant folding
+      - Dead node elimination
+      - Quantization
+
+  scheduling_layer:
+    name: Execution Scheduler
+    strategies:
+      - Static scheduling
+      - Dynamic scheduling
+      - Batch execution
+      - Priority-based execution
+
+  backend_layer:
+    name: Execution Backend
+    supported_backends:
+      - CPU
+      - GPU
+      - WebAssembly
